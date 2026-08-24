@@ -1,0 +1,163 @@
+/* ADAPTIVE */
+
+@media (max-width: 1219px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .header__nav {
+        column-gap: 20px;
+    }
+
+    .header__nav-item {
+        font-size: 14px;
+    }
+
+    .hero__title {
+        font-size: 48px;
+    }
+
+    .products__list-item,
+    .news__list-item {
+        width: calc(50% - 10px);
+    }
+
+    .news__list {
+        flex-wrap: wrap;
+        row-gap: 20px;
+    }
+
+    .about__img {
+        width: calc(50% - 10px);
+    }
+}
+
+@media (max-width: 900px) {
+    .header__top {
+        gap: 20px;
+    }
+
+    .header__contacts-wrapper {
+        column-gap: 10px;
+    }
+
+    .header__bottom {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .header__nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .hero__info {
+        align-items: flex-start;
+    }
+
+    .hero__title {
+        font-size: 40px;
+    }
+
+    .about__texts {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .about__imgs {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .about__img {
+        width: 100%;
+    }
+
+    .footer__main {
+        flex-direction: column;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 700px) {
+    .header__top {
+        flex-direction: column;
+    }
+
+    .header__contacts-wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .header__contacts,
+    .email__text,
+    .phone__text,
+    .email__link,
+    .phone__link {
+        text-align: center;
+    }
+
+    .header__nav {
+        gap: 12px 15px;
+    }
+
+    .header__call {
+        font-size: 14px;
+    }
+
+    .hero__info {
+        flex-direction: column;
+    }
+
+    .hero__title {
+        font-size: 36px;
+    }
+
+    .about__title,
+    .products__title,
+    .news__title {
+        font-size: 36px;
+    }
+
+    .products__list,
+    .news__list {
+        flex-direction: column;
+    }
+
+    .products__list-item,
+    .news__list-item {
+        width: 100%;
+    }
+
+    .footer__navs {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 0 12px;
+    }
+
+    .hero__title {
+        font-size: 30px;
+    }
+
+    .about__title,
+    .products__title,
+    .news__title {
+        font-size: 30px;
+    }
+
+    .products__list-item {
+        padding: 24px 16px;
+    }
+
+    .list-item__title {
+        font-size: 24px;
+    }
+}
